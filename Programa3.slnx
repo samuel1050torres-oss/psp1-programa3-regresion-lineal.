@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/Programa3.Regresion/Programa3.Regresion.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Programa3.Regresion.Tests/Programa3.Regresion.Tests.csproj" />
+  </Folder>
 </Solution>
